@@ -17,6 +17,7 @@ The Rook project is just getting started and is in pre-alpha state. We are track
 - Instrumentation (though Prometheus)
 - Events
 - Remove static IP addresses from MON
+- Run rook inside K8S DaemonSets
 - Improved Discovery Service - support for DNS to enable clients to find roles within the cluster
 - Rook specific Volume Plugins for K8S and others
 
