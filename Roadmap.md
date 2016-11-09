@@ -6,6 +6,7 @@ The Rook project is just getting started and is in pre-alpha state. We are track
 - Improved logging
 - Add support for object storage (RGW)
 - Add support for file systems (MDS)
+- Authentication and Role-based User Management
 - More Automation
   * Automatic management of placement groups
   * Update to CRUSH maps and geo-distribution
@@ -13,7 +14,6 @@ The Rook project is just getting started and is in pre-alpha state. We are track
 
 ### Medium-term
 
-- Authentication and Role-based User Management
 - Remove static IP addresses from MON
 - Improved Discovery Service - support for DNS to enable clients to find roles within the cluster
 - Rook specific Volume Plugins for K8S and others
