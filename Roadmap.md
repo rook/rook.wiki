@@ -1,1 +1,22 @@
-Roadmap
+# Roadmap
+
+The Rook project is just getting started and is in pre-alpha state. We are tracking a few roadmap items in three buckets.
+
+### Short-term
+
+- Documentation
+- Improved logging
+- Add support for object storage (RGW)
+- Add support for file systems (MDS)
+
+### Medium-term
+
+- Authentication and Role-based User Management
+- Remove static IP addresses from MON
+- Improved Discovery Service - support for DNS to enable clients to find roles within the cluster
+- Rook specific Volume Plugins for K8S and others
+
+### Long-term / Wish-list
+
+- Replace MON functionality with etcd -- at its heart the MON is just a distributed KV store. There is a fair amount of duplication with etcd which is used extensively in Rook.
+- Multiple OSDs in the same process -- this work is also relevant to different parts of Ceph
