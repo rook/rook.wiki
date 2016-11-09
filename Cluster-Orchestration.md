@@ -31,7 +31,7 @@ There are only two service managers. Their purpose is only to provide the basics
 Other service managers could be implemented in the future if needed. However, it would be advantageous to use a higher-level orchestrator such as kubernetes to manage the orchestration of applications. 
 
 ### Interface
-*The API is pre-alpha and is likely to change without being backward-compatible*
+*The API is pre-alpha and is likely to change*
 
 A service manager implements:
 - `HandleRefresh(e *RefreshEvent)`
@@ -52,7 +52,7 @@ The service agents are currently:
 If configuration of a service agent requires settings to be determined by the central service manager, the settings are stored in etcd by the service manager, then read from etcd by the service agent.
 
 ### Interface
-*The API is pre-alpha and is likely to change without being backward-compatible*
+*The API is pre-alpha and is likely to change*
 
 Each service agent implements: 
 - `Initialize(context *Context) error`
