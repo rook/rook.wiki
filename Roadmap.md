@@ -1,5 +1,3 @@
-# Roadmap
-
 The Rook project is just getting started and is in pre-alpha state. We are tracking a few roadmap items in three buckets.
 
 ### Short-term
