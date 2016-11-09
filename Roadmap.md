@@ -6,6 +6,10 @@ The Rook project is just getting started and is in pre-alpha state. We are track
 - Improved logging
 - Add support for object storage (RGW)
 - Add support for file systems (MDS)
+- More Automation
+  * Automatic management of placement groups
+  * Update to CRUSH maps and geo-distribution
+  * Scaling embedded etcd
 
 ### Medium-term
 
