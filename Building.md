@@ -1,5 +1,3 @@
-# Building
-
 Rook is golang binary that uses cgo to interface with embedded ceph. The ceph
 project is a submodule of rook and is built from the top level Makefile.
 
