@@ -8,7 +8,6 @@ The Rook project is just getting started and is in pre-alpha state. We are track
 - Add support for file systems (MDS)
 - Authentication and Role-based User Management
 - Run rook inside K8S DaemonSets
-- Remove static IP addresses from MON
 - More Automation
   * Automatic management of placement groups
   * Update to CRUSH maps and geo-distribution
