@@ -1,7 +1,7 @@
 Welcome to the Rook wiki.
 
 ## Contents
-- [Building and Publishing](Build)
+- [Building](Build)
 - [Design Documents](Design)
 - [Roadmap](Roadmap)
 - [FAQ](FAQ)
