@@ -25,4 +25,4 @@ The Rook project is just getting started and is in pre-alpha state. We are track
 
 ### Long-term / Wish-list
 
-- Replace MON functionality with etcd -- at its heart the MON is just a distributed KV store. There is a fair amount of duplication with etcd which is used extensively in Rook.
+- Replace MON functionality with etcd -- at its heart the MON is just a distributed KV store. There is a fair amount of duplication with etcd which is used extensively in Rook. However, its not clear if the [high] cost of removing MONs can be justified.
