@@ -2,7 +2,7 @@ Rook includes ceph as a git submodule. The submodule points to the following rep
 
 Our goal is to keep the fork mostly in sync with upstream Ceph (https://github.com/ceph/ceph). All changes to Ceph should go upstream, and only changes that are specific to Rook scenarios should diverge. Since Rook uses an embedded version of Ceph (libcephd) we expect the divergence to be minimal and related to build issues mostly.
 
-The `master` branch in rook/ceph will match what is in ceph/ceph and be update frequently. The `rook` branch will contain whatever the submodule in rook/rook points to. 
+The `master` branch in rook/ceph will match what is in ceph/ceph and be update frequently. The `rook` branch will contain whatever the submodule in rook/rook points to. Note this will most likely be a forced push.
  
 As we pickup new changes to ceph from upstream we expect that there will be numerous rebases that happen before we settle on the correct set of changes. As a result the `rook` branch in rook/ceph will be force pushed and its history will likely change. However, any prior submodule reference from rook/rook must continue to work, and we will use the following flow to ensure that.
 
@@ -16,4 +16,3 @@ This will create a new branch called `rook20161208` (the convention is `rookYYYY
 Now make your changes in `rook` including any rebases necessary. Push your changes up to rook/ceph and update the submoudle reference as usual.
 
 This admittedly odd workflow is suited for our scenarios as we often change things around when picking up ceph changes, merge PR into rook/ceph before they go upstream, and reduce the amount of conflicts we need to deal with.
-
