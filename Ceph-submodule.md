@@ -22,7 +22,7 @@ If you are making changes that do not involve a rebase, then keep the `rook` bra
 
 ## Helpers
 
-Here's a script to list all the known submodule commit hashes in the rook/rook:
+Here's a script to list all the known submodule commit hashes in rook/rook.
 
 ```
 commits=$(git log --pretty=oneline --raw --no-abbrev --submodule=log ceph | grep '^:' | cut -d' ' -f4)
