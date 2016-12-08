@@ -25,6 +25,18 @@ If you are making changes that do not involve a rebase, then keep the `rook` bra
 Here's a script to list all the known submodule commit hashes in the rook/rook:
 
 ```
-git log --pretty=oneline --raw --no-abbrev --submodule=log ceph | grep '^:' | cut -d' ' -f4
+commits=$(git log --pretty=oneline --raw --no-abbrev --submodule=log ceph | grep '^:' | cut -d' ' -f4)
+for c in ${commits}; do
+    if $(cd ceph; git show $c > /dev/null 2>&1); then
+        b=$(cd ceph; git branch --contains $c | tr -d "* ")
+        if [[ $b != "" ]]; then
+            echo ceph submodule reference $c is in branches $b
+        else
+            echo ceph submodule reference $c exists but not part of a branch
+        fi
+    else
+        echo ceph submodule reference $c is MISSING
+    fi
+done
 ```
 
