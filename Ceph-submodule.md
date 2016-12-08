@@ -11,7 +11,7 @@ In rook/ceph
 git branch rook20161208 rook
 ```
 
-This will create a new branch called `rook20161208` the convention is `rookYYYYMMDD[-digit]` at the last known commit referenced from the submodule in rook/rook.
+This will create a new branch called `rook20161208` (the convention is `rookYYYYMMDD[-digit]`) at the last known commit referenced from the submodule in rook/rook. The new branch will keep the reference alive and enables us to revisit it for hotfixes if needed.
 
 Now make your changes in `rook` including any rebases necessary. Push your changes up to rook/ceph and update the submoudle reference as usual.
 
