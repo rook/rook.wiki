@@ -18,4 +18,13 @@ Now make your changes in `rook` including any rebases necessary. Push your chang
 
 This admittedly odd workflow is suited for our scenarios as we often change things around when picking up ceph changes, merge PR into rook/ceph before they go upstream, and reduce the amount of conflicts we need to deal with.
 
-If you are making changes that do not involve a rebase, then keep the `rook` branch as is and add your changes to it. 
+If you are making changes that do not involve a rebase, then keep the `rook` branch as is and add your changes to it.
+
+## Helpers
+
+Here's a script to list all the known submodule commit hashes in the rook/rook:
+
+```
+git log --pretty=oneline --raw --no-abbrev --submodule=log ceph | grep '^:' | cut -d' ' -f4
+```
+
