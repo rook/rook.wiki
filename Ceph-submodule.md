@@ -6,7 +6,8 @@ The `master` branch in rook/ceph will match what is in ceph/ceph and be update f
  
 As we pickup new changes to ceph from upstream we expect that there will be numerous rebases that happen before we settle on the correct set of changes. As a result the `rook` branch in rook/ceph will be force pushed and its history will likely change. However, any prior submodule reference from rook/rook must continue to work, and we will use the following flow to ensure that.
 
-In rook/ceph
+In rook/ceph, if you plan to make changes that involve a rebase first do the following:
+
 ```
 git branch rook20161208 rook
 ```
@@ -16,3 +17,5 @@ This will create a new branch called `rook20161208` (the convention is `rookYYYY
 Now make your changes in `rook` including any rebases necessary. Push your changes up to rook/ceph and update the submoudle reference as usual.
 
 This admittedly odd workflow is suited for our scenarios as we often change things around when picking up ceph changes, merge PR into rook/ceph before they go upstream, and reduce the amount of conflicts we need to deal with.
+
+If you are making changes that do not involve a rebase, then keep the `rook` branch as is and add your changes to it. 
