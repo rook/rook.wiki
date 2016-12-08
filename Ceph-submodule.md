@@ -27,6 +27,10 @@ Here's a script to list all the known submodule commit hashes in rook/rook.
 ```
 commits=$(git log --pretty=oneline --raw --no-abbrev --submodule=log ceph | grep '^:' | cut -d' ' -f4)
 for c in ${commits}; do
+    # ignore the first commit we used to branch the submodule
+    if [[ "$c" == "c4da56d0cbfcd75e37be29dd4853b23487a3526f" ]]; then
+        continue
+    fi
     if $(cd ceph; git show $c > /dev/null 2>&1); then
         b=$(cd ceph; git branch --contains $c | tr -d "* ")
         if [[ $b != "" ]]; then
@@ -38,5 +42,6 @@ for c in ${commits}; do
         echo ceph submodule reference $c is MISSING
     fi
 done
+
 ```
 
