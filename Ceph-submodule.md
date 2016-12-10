@@ -22,26 +22,30 @@ If you are making changes that do not involve a rebase, then keep the `rook` bra
 
 ## Helpers
 
-Here's a script to list all the known submodule commit hashes in rook/rook.
+There's a script in `build/ceph-submodule-check` that can help check that all references are alive. From the master branch run:
 
 ```
-commits=$(git log --pretty=oneline --raw --no-abbrev --submodule=log ceph | grep '^:' | cut -d' ' -f4)
-for c in ${commits}; do
-    # ignore the first commit we used to branch the submodule
-    if [[ "$c" == "c4da56d0cbfcd75e37be29dd4853b23487a3526f" ]]; then
-        continue
-    fi
-    if $(cd ceph; git show $c > /dev/null 2>&1); then
-        b=$(cd ceph; git branch --contains $c | tr -d "* ")
-        if [[ $b != "" ]]; then
-            echo ceph submodule reference $c is in branches $b
-        else
-            echo ceph submodule reference $c exists but not part of a branch
-        fi
-    else
-        echo ceph submodule reference $c is MISSING
-    fi
-done
-
+> build/ceph-submodule-check 
+ceph submodule reference 49fdbcfdbbe6afa6cc0447c49fa2d61465507a89 is in branches rook20161208
+ceph submodule reference 5e221dbee418242fa07f16315cf44d5f8d69632b is in branches rook20161208
+ceph submodule reference e62bc8f1bab5bd95b1486a7b856a275f70e4e10e is in branches rook20161202
+ceph submodule reference dc39f4b4f761f5eb5b22cc3802331345f432e2f9 is in branches rook20161202
+ceph submodule reference 1d0c72e293c1bc68334f56c6132a9c80140350b8 is in branches rook20161130
+ceph submodule reference 949e02e7af4ab140e207a25baabeb90e6c06553c is MISSING
+ceph submodule reference 137d2718d89128f23387ca15aefdb22bdc175a64 is MISSING
+ceph submodule reference dc578817ca6d169e2225f1ec9428942668f46a8c is MISSING
+ceph submodule reference 8953972151cae60be4999ba4896f78fc358b1150 is MISSING
+ceph submodule reference 763750b0f06f6e27b976853bfe314aa555757e61 is MISSING
+ceph submodule reference 47b199109bbff1db37ddff9461652e30d79df330 is MISSING
+ceph submodule reference d2088b133b2a29a6c1efb22072016ee3268ca3df is MISSING
+ceph submodule reference 12209224c24f589fe0e4918052dbface874faff1 is MISSING
+ceph submodule reference 0cbdba99b4ed85cfdf6d4eb8d6bd65013ed26c23 is MISSING
+ceph submodule reference 56131a5545544369f2cfe5d3c43333082859d69b is MISSING
+ceph submodule reference f1f1910c488036500abc19a36d22cfd7937741aa is MISSING
+ceph submodule reference ad1f5e0c3d9679d1f46250497927112ccb72c9be is MISSING
+ceph submodule reference 239cbebf96dba6c1532702b7a460937ed4ae6785 is MISSING
+ceph submodule reference ccf17262cbaf4cb2795d4b6e72df6c175b504687 is MISSING
+ceph submodule reference b7ce5af680249349a76d79ccf54ff568a736757c is MISSING
+ceph submodule reference d536828eaafa3866e0aaaee703ae0f54dc66ea91 is MISSING
+ceph submodule reference d43b87b16610f5278da38953f4bffa03fb788b17 is MISSING
 ```
-
