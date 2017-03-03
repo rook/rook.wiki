@@ -1,4 +1,4 @@
-## Rook Operator
+## Kubernetes Integration
 The key of this release is integration with Kubernetes:
 - Ceph storage as a first-class entity of Kubernetes
 - Rook operator creates clusters and and manages their health, triggered by a TPR. For each cluster, the operator creates a namespace and starts all the pods and services necessary to consume the storage
