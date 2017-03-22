@@ -4,3 +4,5 @@
 
 - [Stress testing and Benchmarking](https://github.com/rook/rook/wiki/Adding-stress-and-performance-testing-to-Rook): Ways to incorporate `rados bench` type stress/performance testing into Rook
 
+- [Storage Configuration Design](https://github.com/rook/rook/wiki/Storage-Configuration-Design): Features in Rook related to allowing a user to specify what storage resources in the Kubernetes cluster are allowed to be used by Rook and how those resources should be used.
+
