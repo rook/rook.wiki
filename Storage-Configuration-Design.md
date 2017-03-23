@@ -240,6 +240,7 @@ which would then guide the operator's decisions about OSD creation and deploymen
   * CRUSH map creation/population
 * Later milestones
   * Selectors/labels for other component types (e.g. mons, RGW)
+  * hostPath policies and granularity
   * Storage configuration via user specified Node labels (would also enable Kubelet node label support)
   * Cluster storage "policies" to automate storage configuration
   * Improve upgrade story for Rook, including separating each OSD into its own pod
