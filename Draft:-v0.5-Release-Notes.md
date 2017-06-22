@@ -6,15 +6,18 @@ The latest upstream contains the following changes since v0.4:
 
 ## rookd Container 
 - Based on Ubuntu instead of Alpine Linux
-- Ceph **Luminous** is supported (will be the next LTS release soon) and **Kraken is no longer supported**
 - Ceph tools are included
 - No more embedded ceph (or any cgo) in the `rookd` binary
 - Rook daemons shell out to the Ceph tools for all configuration
 
+## Ceph
+- Ceph **Luminous** is supported (will be the next LTS release soon)
+- **Kraken is no longer supported**
+- ceph-mgr is started as required by Luminous
+
 ## Kubernetes Artifacts
 - Names of the deployments, services, daemonsets, pods, etc are named more consistently:
   - rook-ceph-mon, rook-ceph-osd, rook-ceph-mgr, rook-ceph-rgw, rook-ceph-mds
-- The ceph-mgr component is now run as required by Luminous
 - Node affinity and Tolerations added to the Cluster TPR for api, mon, osd, mds, and rgw
 - Each mon is managed with a replicaset
 - Rook Operator Helm chart
