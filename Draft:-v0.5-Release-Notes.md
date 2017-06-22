@@ -16,10 +16,10 @@ The latest upstream contains the following changes since v0.4:
   - rook-ceph-mon, rook-ceph-osd, rook-ceph-mgr, rook-ceph-rgw, rook-ceph-mds
 - The ceph-mgr component is now run as required by Luminous
 - Node affinity and Tolerations added to the Cluster TPR for api, mon, osd, mds, and rgw
-- Each mon is managed with a replicaset and have node affinity
+- Each mon is managed with a replicaset
 - Rook Operator Helm chart
 - A ConfigMap can be used to override Ceph settings in the daemons
 
 ## Build
-- No merge modules
+- No more merge modules
 - External repos are pulled into the build containers
