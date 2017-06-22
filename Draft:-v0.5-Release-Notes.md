@@ -2,7 +2,7 @@ The latest upstream contains the following changes since v0.4:
 
 ## Tools
 - The client binary `rook` was renamed to `rookctl`
-- The `rook-client` container is no longer built. Run the `toolbox` container for access to the `rookctl` tool.
+- The `rook-client` container is no longer built. Run the [toolbox container](https://github.com/rook/rook/blob/master/Documentation/toolbox.md) for access to the `rookctl` tool.
 
 ## rookd Container 
 - Based on Ubuntu instead of Alpine Linux
