@@ -18,10 +18,10 @@ The latest upstream contains the following changes since v0.4:
 ## Kubernetes Artifacts
 - Names of the deployments, services, daemonsets, pods, etc are named more consistently:
   - rook-ceph-mon, rook-ceph-osd, rook-ceph-mgr, rook-ceph-rgw, rook-ceph-mds
-- Node affinity and Tolerations added to the Cluster TPR for api, mon, osd, mds, and rgw
+- [Node affinity and Tolerations](https://github.com/rook/rook/blob/master/Documentation/cluster-tpr.md#placement-configuration-settings) added to the Cluster TPR for api, mon, osd, mds, and rgw
 - Each mon is managed with a replicaset
-- Rook Operator Helm chart
-- A ConfigMap can be used to override Ceph settings in the daemons
+- Rook Operator [Helm chart](https://github.com/rook/rook/blob/master/demo/helm/rook-operator/README.md)
+- A ConfigMap can be used to [override Ceph settings](https://github.com/rook/rook/blob/master/Documentation/advanced-configuration.md#custom-cephconf-settings) in the daemons
 
 ## Build
 - No more git submodules
