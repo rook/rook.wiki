@@ -6,7 +6,7 @@ The latest upstream contains the following changes since v0.4:
 
 ## rookd Container 
 - Based on Ubuntu instead of Alpine Linux
-- Ceph **Luminous** is supported and **Kraken is no longer supported**
+- Ceph **Luminous** is supported (will be the next LTS release soon) and **Kraken is no longer supported**
 - Ceph tools are included
 - No more embedded ceph (or any cgo) in the `rookd` binary
 - Rook daemons shell out to the Ceph tools for all configuration
@@ -21,5 +21,6 @@ The latest upstream contains the following changes since v0.4:
 - A ConfigMap can be used to override Ceph settings in the daemons
 
 ## Build
-- No more merge modules
+- No more git submodules
 - External repos are pulled into the build containers
+- Faster incremental builds based on caching
