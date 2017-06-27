@@ -1,1 +1,1 @@
-Build instructions are maintained in the source tree where the can be versioned with the code. See [src/build/README.md](https://github.com/rook/rook/blob/master/build/README.md) for the latest, or look at the same file in an older branch.
+Build instructions are maintained in the source tree where the can be versioned with the code. See [/images/README.md](https://github.com/rook/rook/blob/master/images/README.md) for the latest, or look at the same file in an older branch.
