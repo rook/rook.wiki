@@ -1,1 +1,0 @@
-This content moved to https://github.com/rook/rook/blob/master/PendingReleaseNotes.md
